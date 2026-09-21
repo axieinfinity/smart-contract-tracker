@@ -1,3 +1,4 @@
 # docs: describe the tracker indexing rules notes
 - record the refund path
 - ops the correlation id
+- note the cost step
